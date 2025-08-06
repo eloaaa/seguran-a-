@@ -1,0 +1,71 @@
+/* Resetando margens e preenchimentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral do corpo da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9; /* Cor de fundo mais suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container principal */
+.container {
+    background-color: #fff; /* Fundo branco para o container */
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    text-align: center;
+    width: 300px;
+}
+
+/* Título da página */
+h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Estilo para o campo de input (onde aparece a senha gerada) */
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+/* Estilo para o botão */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Alteração na cor do botão quando o mouse passa por cima */
+button:hover {
+    background-color: #218838;
+}
+
+/* Estilo para a área de alerta (se quiser adicionar) */
+.alerta {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
